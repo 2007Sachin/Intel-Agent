@@ -2,6 +2,10 @@
 
 Automated competitive intelligence: mention competitors in Slack, and an agent researches them, scores what changed, and files it on a dashboard.
 
+**Live demo:** [intel-agent-alpha.vercel.app](https://intel-agent-alpha.vercel.app) (shows sample data until the workflow writes rows)
+
+![Intel-Agent dashboard](docs/dashboard.png)
+
 ## Problem
 
 Keeping up with competitors means checking the same sites, blogs and feeds every week, then separating real product moves from marketing noise. It is slow, it gets skipped, and by the time it reaches a planning meeting it is stale.
